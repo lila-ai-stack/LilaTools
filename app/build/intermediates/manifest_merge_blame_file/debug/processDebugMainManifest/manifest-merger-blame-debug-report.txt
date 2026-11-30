@@ -1,0 +1,415 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.lilatools.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="24"
+8-->INJECTED
+9        android:targetSdkVersion="34" />
+9-->INJECTED
+10
+11    <!-- Permissions -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:6:5-67
+12-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:7:5-79
+13-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:7:22-76
+14    <uses-permission android:name="android.permission.CAMERA" />
+14-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:8:5-65
+14-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:8:22-62
+15    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+15-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:9:5-71
+15-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:9:22-68
+16    <uses-permission
+16-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:10:5-12:38
+17        android:name="android.permission.READ_EXTERNAL_STORAGE"
+17-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:11:9-64
+18        android:maxSdkVersion="32" />
+18-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:12:9-35
+19    <uses-permission
+19-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:13:5-15:38
+20        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+20-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:14:9-65
+21        android:maxSdkVersion="29" />
+21-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:15:9-35
+22    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+22-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:16:5-76
+22-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:16:22-73
+23
+24    <!-- Features -->
+25    <uses-feature
+25-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:19:5-21:35
+26        android:name="android.hardware.camera"
+26-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:20:9-47
+27        android:required="true" />
+27-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:21:9-32
+28    <uses-feature
+28-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:22:5-24:36
+29        android:name="android.hardware.camera.autofocus"
+29-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:23:9-57
+30        android:required="false" />
+30-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:24:9-33
+31
+32    <permission
+32-->[androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+33        android:name="com.lilatools.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+33-->[androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+34        android:protectionLevel="signature" />
+34-->[androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+35
+36    <uses-permission android:name="com.lilatools.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+36-->[androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+36-->[androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+37
+38    <uses-feature
+38-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
+39        android:name="android.hardware.camera.front"
+39-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
+40        android:required="false" />
+40-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
+41    <uses-feature
+41-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
+42        android:name="android.hardware.camera.flash"
+42-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
+43        android:required="false" />
+43-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
+44    <uses-feature
+44-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
+45        android:name="android.hardware.screen.landscape"
+45-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
+46        android:required="false" />
+46-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
+47    <uses-feature
+47-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
+48        android:name="android.hardware.wifi"
+48-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
+49        android:required="false" />
+49-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
+50
+51    <application
+51-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:26:5-99:19
+52        android:allowBackup="true"
+52-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:27:9-35
+53        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+53-->[androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+54        android:debuggable="true"
+55        android:extractNativeLibs="false"
+55-->INJECTED
+56        android:icon="@drawable/ic_ocr"
+56-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:28:9-40
+57        android:label="@string/app_name"
+57-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:29:9-41
+58        android:roundIcon="@drawable/ic_ocr"
+58-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:30:9-45
+59        android:supportsRtl="true"
+59-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:31:9-35
+60        android:theme="@style/Theme.LilaTools" >
+60-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:32:9-47
+61
+62        <!-- MainActivity -->
+63        <activity
+63-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:35:9-44:20
+64            android:name="com.lilatools.app.MainActivity"
+64-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:36:13-41
+65            android:exported="true"
+65-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:37:13-36
+66            android:label="LilaTools"
+66-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:38:13-38
+67            android:theme="@style/Theme.LilaTools" >
+67-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:39:13-51
+68            <intent-filter>
+68-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:40:13-43:29
+69                <action android:name="android.intent.action.MAIN" />
+69-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:41:17-69
+69-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:41:25-66
+70
+71                <category android:name="android.intent.category.LAUNCHER" />
+71-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:42:17-77
+71-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:42:27-74
+72            </intent-filter>
+73        </activity>
+74
+75        <!-- OcrActivity -->
+76        <activity
+76-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:47:9-51:54
+77            android:name="com.lilatools.app.OcrActivity"
+77-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:48:13-40
+78            android:exported="false"
+78-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:49:13-37
+79            android:label="OCR Scanner"
+79-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:50:13-40
+80            android:theme="@style/Theme.LilaTools" />
+80-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:51:13-51
+81
+82        <!-- TtsActivity -->
+83        <activity
+83-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:54:9-58:54
+84            android:name="com.lilatools.app.TtsActivity"
+84-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:55:13-40
+85            android:exported="false"
+85-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:56:13-37
+86            android:label="Text to Speech"
+86-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:57:13-43
+87            android:theme="@style/Theme.LilaTools" />
+87-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:58:13-51
+88
+89        <!-- SttActivity -->
+90        <activity
+90-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:61:9-65:54
+91            android:name="com.lilatools.app.SttActivity"
+91-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:62:13-40
+92            android:exported="false"
+92-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:63:13-37
+93            android:label="Speech to Text"
+93-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:64:13-43
+94            android:theme="@style/Theme.LilaTools" />
+94-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:65:13-51
+95
+96        <!-- QrScannerActivity -->
+97        <activity
+97-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:68:9-72:54
+98            android:name="com.lilatools.app.QrScannerActivity"
+98-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:69:13-46
+99            android:exported="false"
+99-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:70:13-37
+100            android:label="QR Scanner"
+100-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:71:13-39
+101            android:theme="@style/Theme.LilaTools" />
+101-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:72:13-51
+102
+103        <!-- SecureVaultActivity -->
+104        <activity
+104-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:75:9-79:54
+105            android:name="com.lilatools.app.SecureVaultActivity"
+105-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:76:13-48
+106            android:exported="false"
+106-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:77:13-37
+107            android:label="Secure Vault"
+107-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:78:13-41
+108            android:theme="@style/Theme.LilaTools" />
+108-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:79:13-51
+109
+110        <!-- TranslateActivity -->
+111        <activity
+111-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:82:9-86:54
+112            android:name="com.lilatools.app.TranslateActivity"
+112-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:83:13-46
+113            android:exported="false"
+113-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:84:13-37
+114            android:label="Language Translator"
+114-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:85:13-48
+115            android:theme="@style/Theme.LilaTools" />
+115-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:86:13-51
+116
+117        <!-- FileProvider -->
+118        <provider
+118-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:89:9-97:20
+119            android:name="androidx.core.content.FileProvider"
+119-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:90:13-62
+120            android:authorities="com.lilatools.app.provider"
+120-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:91:13-61
+121            android:exported="false"
+121-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:92:13-37
+122            android:grantUriPermissions="true" >
+122-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:93:13-47
+123            <meta-data
+123-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:94:13-96:63
+124                android:name="android.support.FILE_PROVIDER_PATHS"
+124-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:95:17-67
+125                android:resource="@xml/file_provider_paths" />
+125-->C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:96:17-60
+126        </provider>
+127
+128        <service
+128-->[androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:24:9-33:19
+129            android:name="androidx.camera.core.impl.MetadataHolderService"
+129-->[androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:25:13-75
+130            android:enabled="false"
+130-->[androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:26:13-36
+131            android:exported="false" >
+131-->[androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:27:13-37
+132            <meta-data
+132-->[androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:30:13-32:89
+133                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+133-->[androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:31:17-103
+134                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+134-->[androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:32:17-86
+135        </service>
+136        <service
+136-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:9:9-15:19
+137            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+137-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:10:13-91
+138            android:directBootAware="true"
+138-->[com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:17:13-43
+139            android:exported="false" >
+139-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:11:13-37
+140            <meta-data
+140-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:12:13-14:85
+141                android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar"
+141-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:13:17-120
+142                android:value="com.google.firebase.components.ComponentRegistrar" />
+142-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:14:17-82
+143            <meta-data
+143-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ca090fdf0ec8a0295c070ad6171d67eb\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:12:13-14:85
+144                android:name="com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar"
+144-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ca090fdf0ec8a0295c070ad6171d67eb\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:13:17-114
+145                android:value="com.google.firebase.components.ComponentRegistrar" />
+145-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ca090fdf0ec8a0295c070ad6171d67eb\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:14:17-82
+146            <meta-data
+146-->[com.google.mlkit:vision-common:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8e1a80464dc396c985f654b5d6e3536f\transformed\vision-common-17.3.0\AndroidManifest.xml:12:13-14:85
+147                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+147-->[com.google.mlkit:vision-common:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8e1a80464dc396c985f654b5d6e3536f\transformed\vision-common-17.3.0\AndroidManifest.xml:13:17-124
+148                android:value="com.google.firebase.components.ComponentRegistrar" />
+148-->[com.google.mlkit:vision-common:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8e1a80464dc396c985f654b5d6e3536f\transformed\vision-common-17.3.0\AndroidManifest.xml:14:17-82
+149            <meta-data
+149-->[com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:20:13-22:85
+150                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+150-->[com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:21:17-120
+151                android:value="com.google.firebase.components.ComponentRegistrar" />
+151-->[com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:22:17-82
+152        </service>
+153
+154        <provider
+154-->[com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:9:9-13:38
+155            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+155-->[com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:10:13-78
+156            android:authorities="com.lilatools.app.mlkitinitprovider"
+156-->[com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:11:13-69
+157            android:exported="false"
+157-->[com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:12:13-37
+158            android:initOrder="99" />
+158-->[com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:13:13-35
+159
+160        <activity
+160-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0f91bae628cbb484ad9ac9e96241eb56\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+161            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+161-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0f91bae628cbb484ad9ac9e96241eb56\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+162            android:exported="false"
+162-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0f91bae628cbb484ad9ac9e96241eb56\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+163            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+163-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0f91bae628cbb484ad9ac9e96241eb56\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+164
+165        <meta-data
+165-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d769dec336318b494426162704297e5c\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+166            android:name="com.google.android.gms.version"
+166-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d769dec336318b494426162704297e5c\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+167            android:value="@integer/google_play_services_version" />
+167-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d769dec336318b494426162704297e5c\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+168
+169        <provider
+169-->[androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+170            android:name="androidx.startup.InitializationProvider"
+170-->[androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+171            android:authorities="com.lilatools.app.androidx-startup"
+171-->[androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+172            android:exported="false" >
+172-->[androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+173            <meta-data
+173-->[androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+174                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+174-->[androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+175                android:value="androidx.startup" />
+175-->[androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+176            <meta-data
+176-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\fda8c9548087a5f0fab15b79cff6f032\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+177                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+177-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\fda8c9548087a5f0fab15b79cff6f032\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+178                android:value="androidx.startup" />
+178-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\fda8c9548087a5f0fab15b79cff6f032\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+179            <meta-data
+179-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+180                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+180-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+181                android:value="androidx.startup" />
+181-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+182        </provider>
+183
+184        <receiver
+184-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+185            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+185-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+186            android:directBootAware="false"
+186-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+187            android:enabled="true"
+187-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+188            android:exported="true"
+188-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+189            android:permission="android.permission.DUMP" >
+189-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+190            <intent-filter>
+190-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+191                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+191-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+191-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+192            </intent-filter>
+193            <intent-filter>
+193-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+194                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+194-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+194-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+195            </intent-filter>
+196            <intent-filter>
+196-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+197                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+197-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+197-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+198            </intent-filter>
+199            <intent-filter>
+199-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+200                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+200-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+200-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+201            </intent-filter>
+202        </receiver>
+203
+204        <service
+204-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:29:9-35:19
+205            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+205-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:30:13-103
+206            android:exported="false" >
+206-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:31:13-37
+207            <meta-data
+207-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:32:13-34:39
+208                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+208-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:33:17-94
+209                android:value="cct" />
+209-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:34:17-36
+210        </service>
+211        <service
+211-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:26:9-30:19
+212            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+212-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:27:13-117
+213            android:exported="false"
+213-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:28:13-37
+214            android:permission="android.permission.BIND_JOB_SERVICE" >
+214-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:29:13-69
+215        </service>
+216
+217        <receiver
+217-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:32:9-34:40
+218            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+218-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:33:13-132
+219            android:exported="false" />
+219-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:34:13-37
+220
+221        <activity
+221-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
+222            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+222-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:48:13-74
+223            android:clearTaskOnLaunch="true"
+223-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+224            android:screenOrientation="sensorLandscape"
+224-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
+225            android:stateNotNeeded="true"
+225-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+226            android:theme="@style/zxing_CaptureTheme"
+226-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+227            android:windowSoftInputMode="stateAlwaysHidden" />
+227-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+228    </application>
+229
+230</manifest>

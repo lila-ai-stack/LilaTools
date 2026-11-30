@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string-array name="languages">
+        <item>हिन्दी (Hindi)</item>
+        <item>English</item>
+        <item>मराठी (Marathi)</item>
+    </string-array>
+    <color name="accent">#80CBC4</color>
+    <color name="black">#000000</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="lightGray">#F5F5F5</color>
+    <color name="primary">#00695C</color>
+    <color name="primaryDark">#004D40</color>
+    <color name="teal_200">#80CBC4</color>
+    <color name="teal_500">#00897B</color>
+    <color name="teal_700">#00695C</color>
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">LilaTools</string>
+    <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
+    <string name="image_preview_description">Image Preview</string>
+    <string name="nav_app_bar_navigate_up_description">Navigate up</string>
+    <string name="navigate_up">Navigate up</string>
+    <string name="qr_result_type_format">%1$s · %2$s</string>
+    <string name="title_ocr">Extract Text</string>
+    <string name="title_qr">QR Scanner</string>
+    <string name="title_stt">Speech to Text</string>
+    <string name="title_tts">Text to Speech</string>
+    <style name="FeatureCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardBackgroundColor">@color/cardBackground</item>
+    </style>
+    <style name="Theme.LilaTools" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primaryDark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        
+        <item name="android:statusBarColor">@color/primaryDark</item>
+    </style>
+</resources>

@@ -1,0 +1,166 @@
+[
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_mic_active.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_mic_active.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_tts.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_tts.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_flashlight_on.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_flashlight_on.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\layout_dialog_photo_detail.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\layout\\dialog_photo_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_export.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_export.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\layout_activity_qr_scanner.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\layout\\activity_qr_scanner.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_qr.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_qr.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\xml_file_provider_paths.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\xml\\file_provider_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\menu_menu_tts.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\menu\\menu_tts.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\layout_item_vault_file.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\layout\\item_vault_file.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\layout_activity_tts.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\layout\\activity_tts.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\layout_dialog_video_detail.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\layout\\dialog_video_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\layout_dialog_audio_detail.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\layout\\dialog_audio_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_photo_library.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_photo_library.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_play.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_play.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\layout_activity_secure_vault.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\layout\\activity_secure_vault.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\layout_dialog_tts_settings.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\layout\\dialog_tts_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_vault.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_vault.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_ocr.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_ocr.xml"
+    },
+    {
+        "merged": "com.lilatools.app-debug-39:/drawable_ic_key.xml.flat",
+        "source": "com.lilatools.app-main-41:/drawable/ic_key.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\layout_dialog_change_pin.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\layout\\dialog_change_pin.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_translate.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_translate.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_stt.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_stt.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\layout_activity_translate.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\layout\\activity_translate.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_audio.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_audio.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_mic.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_mic.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\layout_activity_stt.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\layout\\activity_stt.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_camera_alt.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_camera_alt.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\layout_dialog_document_detail.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\layout\\dialog_document_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_bg_circle_translucent.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\bg_circle_translucent.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_document.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_document.xml"
+    },
+    {
+        "merged": "com.lilatools.app-debug-39:/layout_activity_secure_vault.xml.flat",
+        "source": "com.lilatools.app-main-41:/layout/activity_secure_vault.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_paste.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_paste.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\layout_activity_ocr.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\layout\\activity_ocr.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\layout_item_vault_photo.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\layout\\item_vault_photo.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_image_placeholder.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_image_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-debug-39:\\drawable_ic_pause.xml.flat",
+        "source": "C:\\Users\\licha\\.gradle\\daemon\\9.6.0\\com.lilatools.app-main-41:\\drawable\\ic_pause.xml"
+    },
+    {
+        "merged": "com.lilatools.app-debug-39:/layout_dialog_password_entry.xml.flat",
+        "source": "com.lilatools.app-main-41:/layout/dialog_password_entry.xml"
+    }
+]

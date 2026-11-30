@@ -1,0 +1,686 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:2:1-101:12
+INJECTED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:2:1-101:12
+INJECTED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:2:1-101:12
+INJECTED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:2:1-101:12
+MERGED from [androidx.databinding:viewbinding:9.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\b15515feb1d3654432280f34dceffb37\transformed\viewbinding-9.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ff93dced26dd922635b32b32efca4515\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\dfbf1c08a8d0a7e778f030a36fc3cc10\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.camera:camera-video:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\75dae5607d2af6f92012c9e1f50e83da\transformed\camera-video-1.3.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\144f83764f3c100a3147090112e9c42f\transformed\camera-lifecycle-1.3.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\44e4a83ab2a1d00341bde569f1f65928\transformed\camera-core-1.3.4\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-view:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\c1560e68bc3ba80bd39570cbb6ccee13\transformed\camera-view-1.3.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\2fa5cc6e2297fbd9a85c61285b620495\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:text-recognition:16.0.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\b8f311f66e718451e261e391b251152c\transformed\text-recognition-16.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:barcode-scanning:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d247c8a9bfd57b6dab09469c7b8662e6\transformed\barcode-scanning-17.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition:19.0.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\dc1742261820ab32a4c77d172843f8a7\transformed\play-services-mlkit-text-recognition-19.0.1\AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.mlkit:text-recognition-bundled-common:17.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\714cfd22d75b2e17296d096ce253d843\transformed\text-recognition-bundled-common-17.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:barcode-scanning-common:17.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\04d7bc5d571d45751740d70795123dac\transformed\barcode-scanning-common-17.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ca090fdf0ec8a0295c070ad6171d67eb\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8e1a80464dc396c985f654b5d6e3536f\transformed\vision-common-17.3.0\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:2:1-26:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d1713935c73f9c05997be471f193522c\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\6b967b1569fb99a9105fc0aacc37a901\transformed\glide-4.16.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\7e3940a24805928d7d4b03cc2b1f4444\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0f91bae628cbb484ad9ac9e96241eb56\transformed\play-services-base-18.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:vision-interfaces:16.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\1aaa04704bc07ad9db7ba867b3a5b2cf\transformed\vision-interfaces-16.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\7f7ce5c029163f179d1570e6938d39ff\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d769dec336318b494426162704297e5c\transformed\play-services-basement-18.4.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\bd11984d815e1138c1004decdc7ca7f4\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\f30932f661dae650dfa463ffdee95b4a\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\513a5c74643a99918e1a701ccb3b7ce7\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\a425193cb50a191559a5d1b202795b68\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\f11900c4bb5005e0c8ef64613c2dc005\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\1668a56be4e968c20fb011d9e222526e\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0596133e5c7f1964d5ff969a94e33a22\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686b602104a2a2fde88293153d523d1b\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\d703057cf5ad30e9b751b9fe99b331ef\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\fda8c9548087a5f0fab15b79cff6f032\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\8fc3d5d17d5b818b1a77ca0bba6d6d4b\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\80967ffac4f01a25d0ad98037f7f9703\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f663f0903849048a34d7020be033857\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\d9604fb91346dfc553c85d0da6ee32a1\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\558dba1e51b022f7cc3531e3293b1fec\transformed\core-ktx-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\980ba164a022c03ff205fe60213c7e0d\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\5d43ddc7eaa2693c995763b3627250c6\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\cfaa729a8dc62c091e00b834c3a57465\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\7a5060db6f4046173388f4bf66004e63\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\e13b118a4ffa65d5e2ac44a6943989b8\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\2da68844286ca04977345eb576d5fa7b\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\28045f1903dddd8fcb27a754a80d95b5\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\f61d22a1858e9c551025789837e95828\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9c58e458d2fa69a5f7ee60a2b8fe63f7\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\6d01bae184f57b257bf7a5d7c8f8875a\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\b8c127d8271ab4766c8f59bc2da77b07\transformed\exifinterface-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\767dc4a953a0075cfebe9a725d99d191\transformed\gifdecoder-4.16.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\89ac3c908e2a4bbbe87fceefe4d9ccb0\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\54e4c9bdcc4d0cabebe27fb788c7d804\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\4d2fdebf698cf0b8ab9d3658a77396ce\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\1d2b76c1314117e245401526c302c066\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:15:1-38:12
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\f2b786eae0fd4ecc0f3c2f26e87a76cb\transformed\transport-api-2.2.1\AndroidManifest.xml:15:1-22:12
+MERGED from [com.google.firebase:firebase-components:16.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\67d849a90430793f253bb4bf34ca1a03\transformed\firebase-components-16.1.0\AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\49cb3ac2ec593a22844678dc1986ef5f\transformed\firebase-encoders-json-17.1.0\AndroidManifest.xml:15:1-23:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\928ffab16c4aea571a7a748b8b3b0311\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\faa6f215af2e131b5acb5c5edcd32de2\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8efbf74d1fca77e20b57bdb16ff2f678\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\3cbe0a5b234568c6673d660cdbd546de\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:17:1-56:12
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\licha\.gradle\caches\9.6.0\transforms\468ca4300a8a182e1282d3823aed9eab\transformed\image-1.0.0-beta1\AndroidManifest.xml:2:1-9:12
+	package
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:3:5-32
+		INJECTED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:6:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:26:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:26:5-67
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:6:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:7:22-76
+uses-permission#android.permission.CAMERA
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:8:5-65
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:22:5-65
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:22:5-65
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:8:22-62
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:9:5-71
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:9:22-68
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:10:5-12:38
+	android:maxSdkVersion
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:12:9-35
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:11:9-64
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:13:5-15:38
+	android:maxSdkVersion
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:15:9-35
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:14:9-65
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:16:5-76
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:16:22-73
+uses-feature#android.hardware.camera
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:19:5-21:35
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:25:5-27:36
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:25:5-27:36
+	android:required
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:21:9-32
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:20:9-47
+uses-feature#android.hardware.camera.autofocus
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:22:5-24:36
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:33:5-35:36
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:33:5-35:36
+	android:required
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:24:9-33
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:23:9-57
+application
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:26:5-99:19
+INJECTED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:26:5-99:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ff93dced26dd922635b32b32efca4515\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ff93dced26dd922635b32b32efca4515\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\dfbf1c08a8d0a7e778f030a36fc3cc10\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\dfbf1c08a8d0a7e778f030a36fc3cc10\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\44e4a83ab2a1d00341bde569f1f65928\transformed\camera-core-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\44e4a83ab2a1d00341bde569f1f65928\transformed\camera-core-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ca090fdf0ec8a0295c070ad6171d67eb\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ca090fdf0ec8a0295c070ad6171d67eb\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8e1a80464dc396c985f654b5d6e3536f\transformed\vision-common-17.3.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8e1a80464dc396c985f654b5d6e3536f\transformed\vision-common-17.3.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:8:5-24:19
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:8:5-24:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0f91bae628cbb484ad9ac9e96241eb56\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0f91bae628cbb484ad9ac9e96241eb56\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\7f7ce5c029163f179d1570e6938d39ff\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\7f7ce5c029163f179d1570e6938d39ff\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d769dec336318b494426162704297e5c\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d769dec336318b494426162704297e5c\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\fda8c9548087a5f0fab15b79cff6f032\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\fda8c9548087a5f0fab15b79cff6f032\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\89ac3c908e2a4bbbe87fceefe4d9ccb0\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\89ac3c908e2a4bbbe87fceefe4d9ccb0\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\1d2b76c1314117e245401526c302c066\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\1d2b76c1314117e245401526c302c066\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:25:5-39:19
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:46:5-54:19
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:46:5-54:19
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\licha\.gradle\caches\9.6.0\transforms\468ca4300a8a182e1282d3823aed9eab\transformed\image-1.0.0-beta1\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\licha\.gradle\caches\9.6.0\transforms\468ca4300a8a182e1282d3823aed9eab\transformed\image-1.0.0-beta1\AndroidManifest.xml:7:5-20
+	android:extractNativeLibs
+		INJECTED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:31:9-35
+	android:label
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:29:9-41
+	android:roundIcon
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:30:9-45
+	android:icon
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:28:9-40
+	android:allowBackup
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:27:9-35
+	android:theme
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:32:9-47
+activity#com.lilatools.app.MainActivity
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:35:9-44:20
+	android:label
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:38:13-38
+	android:exported
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:37:13-36
+	android:theme
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:39:13-51
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:36:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:40:13-43:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:41:17-69
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:41:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:42:17-77
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:42:27-74
+activity#com.lilatools.app.OcrActivity
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:47:9-51:54
+	android:label
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:50:13-40
+	android:exported
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:49:13-37
+	android:theme
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:51:13-51
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:48:13-40
+activity#com.lilatools.app.TtsActivity
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:54:9-58:54
+	android:label
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:57:13-43
+	android:exported
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:56:13-37
+	android:theme
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:58:13-51
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:55:13-40
+activity#com.lilatools.app.SttActivity
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:61:9-65:54
+	android:label
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:64:13-43
+	android:exported
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:63:13-37
+	android:theme
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:65:13-51
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:62:13-40
+activity#com.lilatools.app.QrScannerActivity
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:68:9-72:54
+	android:label
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:71:13-39
+	android:exported
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:70:13-37
+	android:theme
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:72:13-51
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:69:13-46
+activity#com.lilatools.app.SecureVaultActivity
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:75:9-79:54
+	android:label
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:78:13-41
+	android:exported
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:77:13-37
+	android:theme
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:79:13-51
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:76:13-48
+activity#com.lilatools.app.TranslateActivity
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:82:9-86:54
+	android:label
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:85:13-48
+	android:exported
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:84:13-37
+	android:theme
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:86:13-51
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:83:13-46
+provider#androidx.core.content.FileProvider
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:89:9-97:20
+	android:grantUriPermissions
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:93:13-47
+	android:authorities
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:91:13-61
+	android:exported
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:92:13-37
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:90:13-62
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:94:13-96:63
+	android:resource
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:96:17-60
+	android:name
+		ADDED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml:95:17-67
+uses-sdk
+INJECTED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:9.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\b15515feb1d3654432280f34dceffb37\transformed\viewbinding-9.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:9.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\b15515feb1d3654432280f34dceffb37\transformed\viewbinding-9.5.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ff93dced26dd922635b32b32efca4515\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ff93dced26dd922635b32b32efca4515\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\dfbf1c08a8d0a7e778f030a36fc3cc10\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\dfbf1c08a8d0a7e778f030a36fc3cc10\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.camera:camera-video:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\75dae5607d2af6f92012c9e1f50e83da\transformed\camera-video-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\75dae5607d2af6f92012c9e1f50e83da\transformed\camera-video-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\144f83764f3c100a3147090112e9c42f\transformed\camera-lifecycle-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\144f83764f3c100a3147090112e9c42f\transformed\camera-lifecycle-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\44e4a83ab2a1d00341bde569f1f65928\transformed\camera-core-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\44e4a83ab2a1d00341bde569f1f65928\transformed\camera-core-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-view:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\c1560e68bc3ba80bd39570cbb6ccee13\transformed\camera-view-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\c1560e68bc3ba80bd39570cbb6ccee13\transformed\camera-view-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\2fa5cc6e2297fbd9a85c61285b620495\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\2fa5cc6e2297fbd9a85c61285b620495\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:text-recognition:16.0.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\b8f311f66e718451e261e391b251152c\transformed\text-recognition-16.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:text-recognition:16.0.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\b8f311f66e718451e261e391b251152c\transformed\text-recognition-16.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:barcode-scanning:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d247c8a9bfd57b6dab09469c7b8662e6\transformed\barcode-scanning-17.3.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:barcode-scanning:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d247c8a9bfd57b6dab09469c7b8662e6\transformed\barcode-scanning-17.3.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition:19.0.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\dc1742261820ab32a4c77d172843f8a7\transformed\play-services-mlkit-text-recognition-19.0.1\AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition:19.0.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\dc1742261820ab32a4c77d172843f8a7\transformed\play-services-mlkit-text-recognition-19.0.1\AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:text-recognition-bundled-common:17.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\714cfd22d75b2e17296d096ce253d843\transformed\text-recognition-bundled-common-17.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:text-recognition-bundled-common:17.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\714cfd22d75b2e17296d096ce253d843\transformed\text-recognition-bundled-common-17.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:barcode-scanning-common:17.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\04d7bc5d571d45751740d70795123dac\transformed\barcode-scanning-common-17.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:barcode-scanning-common:17.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\04d7bc5d571d45751740d70795123dac\transformed\barcode-scanning-common-17.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ca090fdf0ec8a0295c070ad6171d67eb\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ca090fdf0ec8a0295c070ad6171d67eb\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8e1a80464dc396c985f654b5d6e3536f\transformed\vision-common-17.3.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8e1a80464dc396c985f654b5d6e3536f\transformed\vision-common-17.3.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:6:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d1713935c73f9c05997be471f193522c\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d1713935c73f9c05997be471f193522c\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\6b967b1569fb99a9105fc0aacc37a901\transformed\glide-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\6b967b1569fb99a9105fc0aacc37a901\transformed\glide-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\7e3940a24805928d7d4b03cc2b1f4444\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\7e3940a24805928d7d4b03cc2b1f4444\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0f91bae628cbb484ad9ac9e96241eb56\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0f91bae628cbb484ad9ac9e96241eb56\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.mlkit:vision-interfaces:16.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\1aaa04704bc07ad9db7ba867b3a5b2cf\transformed\vision-interfaces-16.3.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:vision-interfaces:16.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\1aaa04704bc07ad9db7ba867b3a5b2cf\transformed\vision-interfaces-16.3.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\7f7ce5c029163f179d1570e6938d39ff\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\7f7ce5c029163f179d1570e6938d39ff\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d769dec336318b494426162704297e5c\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d769dec336318b494426162704297e5c\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\bd11984d815e1138c1004decdc7ca7f4\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\bd11984d815e1138c1004decdc7ca7f4\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\f30932f661dae650dfa463ffdee95b4a\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\f30932f661dae650dfa463ffdee95b4a\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\513a5c74643a99918e1a701ccb3b7ce7\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\513a5c74643a99918e1a701ccb3b7ce7\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\a425193cb50a191559a5d1b202795b68\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\a425193cb50a191559a5d1b202795b68\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\f11900c4bb5005e0c8ef64613c2dc005\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\f11900c4bb5005e0c8ef64613c2dc005\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\1668a56be4e968c20fb011d9e222526e\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\1668a56be4e968c20fb011d9e222526e\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0596133e5c7f1964d5ff969a94e33a22\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0596133e5c7f1964d5ff969a94e33a22\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686b602104a2a2fde88293153d523d1b\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686b602104a2a2fde88293153d523d1b\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\d703057cf5ad30e9b751b9fe99b331ef\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\d703057cf5ad30e9b751b9fe99b331ef\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\fda8c9548087a5f0fab15b79cff6f032\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\fda8c9548087a5f0fab15b79cff6f032\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\8fc3d5d17d5b818b1a77ca0bba6d6d4b\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\8fc3d5d17d5b818b1a77ca0bba6d6d4b\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\80967ffac4f01a25d0ad98037f7f9703\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\80967ffac4f01a25d0ad98037f7f9703\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f663f0903849048a34d7020be033857\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f663f0903849048a34d7020be033857\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\d9604fb91346dfc553c85d0da6ee32a1\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\d9604fb91346dfc553c85d0da6ee32a1\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\558dba1e51b022f7cc3531e3293b1fec\transformed\core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\558dba1e51b022f7cc3531e3293b1fec\transformed\core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\980ba164a022c03ff205fe60213c7e0d\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\980ba164a022c03ff205fe60213c7e0d\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\5d43ddc7eaa2693c995763b3627250c6\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\5d43ddc7eaa2693c995763b3627250c6\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\cfaa729a8dc62c091e00b834c3a57465\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\cfaa729a8dc62c091e00b834c3a57465\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\7a5060db6f4046173388f4bf66004e63\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\7a5060db6f4046173388f4bf66004e63\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\e13b118a4ffa65d5e2ac44a6943989b8\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\e13b118a4ffa65d5e2ac44a6943989b8\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\2da68844286ca04977345eb576d5fa7b\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\2da68844286ca04977345eb576d5fa7b\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\28045f1903dddd8fcb27a754a80d95b5\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\28045f1903dddd8fcb27a754a80d95b5\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\f61d22a1858e9c551025789837e95828\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\f61d22a1858e9c551025789837e95828\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9c58e458d2fa69a5f7ee60a2b8fe63f7\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9c58e458d2fa69a5f7ee60a2b8fe63f7\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\6d01bae184f57b257bf7a5d7c8f8875a\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\6d01bae184f57b257bf7a5d7c8f8875a\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\b8c127d8271ab4766c8f59bc2da77b07\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\b8c127d8271ab4766c8f59bc2da77b07\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\767dc4a953a0075cfebe9a725d99d191\transformed\gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\767dc4a953a0075cfebe9a725d99d191\transformed\gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\89ac3c908e2a4bbbe87fceefe4d9ccb0\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\89ac3c908e2a4bbbe87fceefe4d9ccb0\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\54e4c9bdcc4d0cabebe27fb788c7d804\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\54e4c9bdcc4d0cabebe27fb788c7d804\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\4d2fdebf698cf0b8ab9d3658a77396ce\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\4d2fdebf698cf0b8ab9d3658a77396ce\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\1d2b76c1314117e245401526c302c066\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\1d2b76c1314117e245401526c302c066\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\f2b786eae0fd4ecc0f3c2f26e87a76cb\transformed\transport-api-2.2.1\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\f2b786eae0fd4ecc0f3c2f26e87a76cb\transformed\transport-api-2.2.1\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-components:16.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\67d849a90430793f253bb4bf34ca1a03\transformed\firebase-components-16.1.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-components:16.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\67d849a90430793f253bb4bf34ca1a03\transformed\firebase-components-16.1.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\49cb3ac2ec593a22844678dc1986ef5f\transformed\firebase-encoders-json-17.1.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\49cb3ac2ec593a22844678dc1986ef5f\transformed\firebase-encoders-json-17.1.0\AndroidManifest.xml:19:5-21:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\928ffab16c4aea571a7a748b8b3b0311\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\928ffab16c4aea571a7a748b8b3b0311\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\faa6f215af2e131b5acb5c5edcd32de2\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\faa6f215af2e131b5acb5c5edcd32de2\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8efbf74d1fca77e20b57bdb16ff2f678\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8efbf74d1fca77e20b57bdb16ff2f678\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\3cbe0a5b234568c6673d660cdbd546de\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\3cbe0a5b234568c6673d660cdbd546de\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:20:5-44
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\licha\.gradle\caches\9.6.0\transforms\468ca4300a8a182e1282d3823aed9eab\transformed\image-1.0.0-beta1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\licha\.gradle\caches\9.6.0\transforms\468ca4300a8a182e1282d3823aed9eab\transformed\image-1.0.0-beta1\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\AndroidManifest.xml
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\44e4a83ab2a1d00341bde569f1f65928\transformed\camera-core-1.3.4\AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\44e4a83ab2a1d00341bde569f1f65928\transformed\camera-core-1.3.4\AndroidManifest.xml:29:9-33:78
+	tools:node
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:29:13-31
+	android:enabled
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:26:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:28:13-75
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:25:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\licha\.gradle\caches\9.6.0\transforms\6f8fb603fd0bd333de371c771b04eda3\transformed\camera-camera2-1.3.4\AndroidManifest.xml:31:17-103
+service#com.google.mlkit.common.internal.MlKitComponentDiscoveryService
+ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ca090fdf0ec8a0295c070ad6171d67eb\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ca090fdf0ec8a0295c070ad6171d67eb\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8e1a80464dc396c985f654b5d6e3536f\transformed\vision-common-17.3.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8e1a80464dc396c985f654b5d6e3536f\transformed\vision-common-17.3.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:15:9-23:19
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:15:9-23:19
+	android:exported
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:11:13-37
+	tools:targetApi
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:19:13-32
+	android:directBootAware
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:17:13-43
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:10:13-91
+meta-data#com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar
+ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\3c88615d398a93ab765329470c3311d6\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:13:17-120
+meta-data#com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar
+ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ca090fdf0ec8a0295c070ad6171d67eb\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ca090fdf0ec8a0295c070ad6171d67eb\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\ca090fdf0ec8a0295c070ad6171d67eb\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:13:17-114
+meta-data#com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar
+ADDED from [com.google.mlkit:vision-common:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8e1a80464dc396c985f654b5d6e3536f\transformed\vision-common-17.3.0\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.mlkit:vision-common:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8e1a80464dc396c985f654b5d6e3536f\transformed\vision-common-17.3.0\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.mlkit:vision-common:17.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\8e1a80464dc396c985f654b5d6e3536f\transformed\vision-common-17.3.0\AndroidManifest.xml:13:17-124
+provider#com.google.mlkit.common.internal.MlKitInitProvider
+ADDED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:9:9-13:38
+	android:authorities
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:11:13-69
+	android:exported
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:12:13-37
+	android:initOrder
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:13:13-35
+	android:name
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:10:13-78
+meta-data#com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar
+ADDED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\686e5345ef450fd45e132daacc854648\transformed\common-18.11.0\AndroidManifest.xml:21:17-120
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0f91bae628cbb484ad9ac9e96241eb56\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0f91bae628cbb484ad9ac9e96241eb56\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0f91bae628cbb484ad9ac9e96241eb56\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\0f91bae628cbb484ad9ac9e96241eb56\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d769dec336318b494426162704297e5c\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d769dec336318b494426162704297e5c\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\d769dec336318b494426162704297e5c\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\fda8c9548087a5f0fab15b79cff6f032\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\fda8c9548087a5f0fab15b79cff6f032\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\89ac3c908e2a4bbbe87fceefe4d9ccb0\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\89ac3c908e2a4bbbe87fceefe4d9ccb0\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\95a915489c979ccdf78c04bdc18577c6\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\fda8c9548087a5f0fab15b79cff6f032\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\fda8c9548087a5f0fab15b79cff6f032\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\licha\.gradle\caches\9.6.0\transforms\fda8c9548087a5f0fab15b79cff6f032\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+permission#com.lilatools.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+uses-permission#com.lilatools.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\027a053a5398728e99fbaafc073ed372\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\licha\.gradle\caches\9.6.0\transforms\4b29255fc29b882a67f858c9280baccf\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:29:9-35:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:36:9-38:40
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:36:9-38:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:30:13-103
+meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:32:13-34:39
+	android:value
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:34:17-36
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\licha\.gradle\caches\9.6.0\transforms\a0466e0049283fd7bee08a4e926e25d7\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:33:17-94
+service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:26:9-30:19
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:28:13-37
+	android:permission
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:29:13-69
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:27:13-117
+receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:32:9-34:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\licha\.gradle\caches\9.6.0\transforms\0644f0c29ec6705bc796255a74780bed\transformed\transport-runtime-2.2.6\AndroidManifest.xml:33:13-132
+uses-feature#android.hardware.camera.front
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
+uses-feature#android.hardware.camera.flash
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
+uses-feature#android.hardware.screen.landscape
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
+uses-feature#android.hardware.wifi
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
+activity#com.journeyapps.barcodescanner.CaptureActivity
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
+	android:screenOrientation
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
+	android:clearTaskOnLaunch
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+	android:stateNotNeeded
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+	android:windowSoftInputMode
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+	android:theme
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\licha\.gradle\caches\9.6.0\transforms\9e3f484bc64733b66876f83b845d534d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:48:13-74

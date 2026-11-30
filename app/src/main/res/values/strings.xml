@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LilaTools</string>
+    <string name="title_ocr">Extract Text</string>
+    <string name="title_tts">Text to Speech</string>
+    <string name="title_stt">Speech to Text</string>
+    <string name="title_qr">QR Scanner</string>
+    <string name="image_preview_description">Image Preview</string>
+    <string name="navigate_up">Navigate up</string>
+    <string name="nav_app_bar_navigate_up_description">Navigate up</string>
+    <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
+    <string name="qr_result_type_format">%1$s · %2$s</string>
+
+    <string-array name="languages">
+        <item>हिन्दी (Hindi)</item>
+        <item>English</item>
+        <item>मराठी (Marathi)</item>
+    </string-array>
+</resources>

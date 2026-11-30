@@ -1,0 +1,8 @@
+com.lilatools.app-pngs-0 C:\Users\licha\AndroidStudioProjects\LilaTools\app\build\generated\res\pngs\debug
+com.lilatools.app-updated_navigation_xml-1 C:\Users\licha\AndroidStudioProjects\LilaTools\app\build\generated\updated_navigation_xml\debug
+com.lilatools.app-packageDebugResources-2 C:\Users\licha\AndroidStudioProjects\LilaTools\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.lilatools.app-packageDebugResources-3 C:\Users\licha\AndroidStudioProjects\LilaTools\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.lilatools.app-debug-4 C:\Users\licha\AndroidStudioProjects\LilaTools\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.lilatools.app-debug-5 C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\debug\res
+com.lilatools.app-main-6 C:\Users\licha\AndroidStudioProjects\LilaTools\app\src\main\res
+gradleHome-0 C:\Users\licha\.gradle

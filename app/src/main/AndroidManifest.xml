@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.lilatools.app">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="29" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <!-- Features -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="true" />
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_ocr"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_ocr"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LilaTools">
+
+        <!-- MainActivity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="LilaTools"
+            android:theme="@style/Theme.LilaTools">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- OcrActivity -->
+        <activity
+            android:name=".OcrActivity"
+            android:exported="false"
+            android:label="OCR Scanner"
+            android:theme="@style/Theme.LilaTools" />
+
+        <!-- TtsActivity -->
+        <activity
+            android:name=".TtsActivity"
+            android:exported="false"
+            android:label="Text to Speech"
+            android:theme="@style/Theme.LilaTools" />
+
+        <!-- SttActivity -->
+        <activity
+            android:name=".SttActivity"
+            android:exported="false"
+            android:label="Speech to Text"
+            android:theme="@style/Theme.LilaTools" />
+
+        <!-- QrScannerActivity -->
+        <activity
+            android:name=".QrScannerActivity"
+            android:exported="false"
+            android:label="QR Scanner"
+            android:theme="@style/Theme.LilaTools" />
+
+        <!-- SecureVaultActivity -->
+        <activity
+            android:name=".SecureVaultActivity"
+            android:exported="false"
+            android:label="Secure Vault"
+            android:theme="@style/Theme.LilaTools" />
+
+        <!-- TranslateActivity -->
+        <activity
+            android:name=".TranslateActivity"
+            android:exported="false"
+            android:label="Language Translator"
+            android:theme="@style/Theme.LilaTools" />
+
+        <!-- FileProvider -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.lilatools.app.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_provider_paths" />
+        </provider>
+
+    </application>
+
+</manifest>
